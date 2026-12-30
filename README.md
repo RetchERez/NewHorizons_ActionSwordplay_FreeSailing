@@ -8,6 +8,11 @@ By RetchERezzed
 
 Version 1.0
 
+<p align="center">
+<img src="images/screenshot-1.png" alt="New Horizons - Action Swordplay And Free Sailing, picture 1" width="48%">
+<img src="images/screenshot-2.png" alt="New Horizons - Action Swordplay And Free Sailing, picture 2" width="48%">
+</p>
+
 ## Installation
 
 * Use a clean, unheadered Uncharted Waters - New Horizons (USA) SNES ROM
